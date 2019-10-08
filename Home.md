@@ -75,6 +75,13 @@ public void TestMethod()
 ~~~~
 
 For asynchronous operations, use methods GivenAsync, WhenAsync, ThenAsync or AndAsync.
-To get the current page at runtime Given-When-Then, use the Method CheckTypeAndGetPage. It checks the page type. If it is true then returns the page. If not, fail the test\n
+
+
+To get the current page at runtime Given-When-Then, use the Method CheckTypeAndGetPage. It checks the page type. If it is true then returns the page. If not, fail the test.
+
+
 The principle of its work is quite simple. She takes an approach Given-When-Then.
 You can find examples of its use [here](https://github.com/GetcuReone/MvvmFrame.Wpf/blob/dev-4/MvvmFrame.Wpf/MvvmFrame.Wpf.UnitTests/PageTests/PageTests.cs).
+
+
+Library performance checked by [tests](https://github.com/GetcuReone/MvvmFrame.Wpf.TestAdapter/tree/master/MvvmFrame.Wpf.TestAdapter/MvvmFrame.Wpf.TestAdapter.UnitTests)
