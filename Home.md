@@ -7,15 +7,10 @@ Now I will briefly describe how to use it.
 1. You must inherit your class with tests from class FrameTestBase
 2. You must describe your unit given. You will be given a frame to enter the 1st block
 
-`public class TestClass: FrameTestBase
-{
-
-   public void TestMethod()
-   {
-       Given("your description", frame => { \\ your code given })
-   }
-
-}`
+`public void TestMethod()`
+   `{`
+       `Given("your description", frame => { \\ your code given })`
+   `}`
 
 3. If necessary, add the number of blocks you need is given through the AND Method.
 
